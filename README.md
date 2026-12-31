@@ -1,14 +1,13 @@
-# Pass — Landing de venta (GitHub Pages)
+# Pass — Landing oficial (GitHub Pages)
 
-Página estática para vender licencias de Pass ($15 pago único). Compra vía Discord.
+Página estática de Pass, el gestor de contraseñas 100% local para Android.
 
-## Publicar en GitHub Pages (gratis)
+- Modelo: **prueba gratis de 14 días** y luego **suscripción mensual o anual** gestionada por Google Play.
+- Enlaces a Google Play, Términos, Privacidad y Eliminación de cuenta.
+- 100% estática, sin backend.
 
-1. Crea un repo público, por ejemplo `pass-landing`.
-2. Sube `index.html`, `icon.png`, `logo.png` y `.nojekyll` a la raíz.
-3. En el repo: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root)** → Save.
-4. En ~1 minuto quedará en `https://TUUSUARIO.github.io/pass-landing/`.
+## Publicar en GitHub Pages
 
-## Notas
-- El botón de compra apunta a tu Discord. Ideal: cambia ese enlace por una **invitación** (`https://discord.gg/XXXX`) para que el comprador pueda unirse; los enlaces `discord.com/channels/...` solo funcionan si ya está dentro del servidor.
-- Sin servidor: es 100% estático.
+Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main / (root).
+
+URL esperada: `https://alvijosei20-cpu.github.io/pass-landing/`
